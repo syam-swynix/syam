@@ -4,6 +4,16 @@ app_publisher = "syam"
 app_description = "its syam app"
 app_email = "koppisetti.syam@gmail.com"
 app_license = "mit"
+###########################################
+# Find the app_include_css and app_include_js sections and update them:
+
+web_include_css = [
+    "/assets/syam/css/login.css"
+]
+
+web_include_js = [
+    "/assets/syam/js/login.js"
+]
 
 # Apps
 # ------------------

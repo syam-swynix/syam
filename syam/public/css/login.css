@@ -1,0 +1,118 @@
+/* ===== SYAM LUXURY LOGIN ===== */
+
+body[data-path="login"] {
+    background: radial-gradient(circle at top, #111 0%, #000 70%);
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+/* Center card */
+body[data-path="login"] .page-card {
+    background: rgba(15, 15, 15, 0.95);
+    border-radius: 18px;
+    border: 2px solid rgba(218,165,32,.35);
+    box-shadow:
+        0 0 40px rgba(218,165,32,.35),
+        inset 0 0 25px rgba(218,165,32,.15);
+    padding: 40px 35px;
+    max-width: 420px;
+}
+
+/* Logo wrapper (injected by JS) */
+.syam-logo {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    padding: 14px;
+    border: 3px solid #DAA520;
+    box-shadow: 0 0 30px rgba(218,165,32,.6);
+    background: #000;
+}
+
+/* Title */
+.syam-title {
+    text-align: center;
+    color: #DAA520;
+    font-size: 30px;
+    letter-spacing: 6px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.syam-subtitle {
+    text-align: center;
+    color: rgba(218,165,32,.7);
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+body[data-path="login"] .form-control {
+    background: #111;
+    border: 1px solid rgba(218,165,32,.4);
+    color: #DAA520;
+    border-radius: 10px;
+    padding: 12px 15px 12px 42px;
+}
+
+body[data-path="login"] .form-control::placeholder {
+    color: rgba(218,165,32,.6);
+}
+
+body[data-path="login"] .form-control:focus {
+    border-color: #FFD700;
+    box-shadow: 0 0 12px rgba(218,165,32,.5);
+}
+
+/* Input icons */
+.input-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #DAA520;
+    font-size: 16px;
+}
+
+/* Button */
+body[data-path="login"] .btn-primary {
+    background: linear-gradient(135deg, #FFD700, #B8860B);
+    border: none;
+    color: #000;
+    font-weight: 700;
+    letter-spacing: 3px;
+    border-radius: 10px;
+    padding: 14px;
+    margin-top: 10px;
+    box-shadow: 0 0 20px rgba(218,165,32,.6);
+}
+
+body[data-path="login"] .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px rgba(218,165,32,.9);
+}
+
+/* Forgot password */
+body[data-path="login"] a {
+    color: rgba(218,165,32,.8);
+    text-align: center;
+    display: block;
+    margin-top: 14px;
+}
+
+/* Footer */
+body[data-path="login"] .page-card::after {
+    content: "Powered by ERPNext";
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: rgba(218,165,32,.45);
+    font-size: 13px;
+}
+
+/* Remove default footer */
+.login-footer {
+    display: none;
+}

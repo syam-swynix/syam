@@ -1,0 +1,161 @@
+/* Login Page Customization */
+body[data-path="login"] {
+    background: #000000;
+    background-image: radial-gradient(circle at 50% 20%, rgba(218, 165, 32, 0.1) 0%, transparent 50%),
+                      radial-gradient(circle at 50% 80%, rgba(218, 165, 32, 0.05) 0%, transparent 50%);
+}
+
+body[data-path="login"] .page-card {
+    background: linear-gradient(145deg, rgba(20, 20, 20, 0.95), rgba(10, 10, 10, 0.98));
+    border: 2px solid rgba(218, 165, 32, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(218, 165, 32, 0.2),
+                inset 0 1px 0 rgba(218, 165, 32, 0.1);
+    max-width: 450px;
+    padding: 40px;
+}
+
+/* Logo Container */
+body[data-path="login"] .page-card-head {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+body[data-path="login"] .page-card-head .brand-logo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 20px;
+    background: radial-gradient(circle, rgba(218, 165, 32, 0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    border: 3px solid #DAA520;
+    padding: 15px;
+    box-shadow: 0 0 30px rgba(218, 165, 32, 0.4),
+                0 0 10px rgba(218, 165, 32, 0.2) inset;
+}
+
+/* Title Styling */
+body[data-path="login"] .page-card-head .page-title {
+    color: #DAA520;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin: 15px 0 5px;
+    text-shadow: 0 0 20px rgba(218, 165, 32, 0.5);
+}
+
+body[data-path="login"] .page-card-head::after {
+    content: "— ERPNEXT —";
+    display: block;
+    color: rgba(218, 165, 32, 0.7);
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+/* Login Section Title */
+body[data-path="login"] .form-section-heading {
+    color: #DAA520;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-align: center;
+    margin: 30px 0 25px;
+    text-transform: uppercase;
+}
+
+/* Input Fields */
+body[data-path="login"] .form-control {
+    background: rgba(30, 30, 30, 0.8);
+    border: 1px solid rgba(218, 165, 32, 0.3);
+    border-radius: 8px;
+    color: #DAA520;
+    padding: 12px 15px 12px 45px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+body[data-path="login"] .form-control:focus {
+    background: rgba(40, 40, 40, 0.9);
+    border-color: #DAA520;
+    box-shadow: 0 0 15px rgba(218, 165, 32, 0.3);
+    color: #DAA520;
+}
+
+body[data-path="login"] .form-control::placeholder {
+    color: rgba(218, 165, 32, 0.5);
+}
+
+/* Input Icons */
+body[data-path="login"] .input-with-feedback {
+    position: relative;
+}
+
+body[data-path="login"] .input-with-feedback::before {
+    content: "👤";
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    z-index: 1;
+    filter: grayscale(1) brightness(1.5);
+}
+
+body[data-path="login"] .form-group:nth-of-type(2) .input-with-feedback::before {
+    content: "🔒";
+}
+
+/* Login Button */
+body[data-path="login"] .btn-primary {
+    background: linear-gradient(145deg, #DAA520, #B8860B);
+    border: none;
+    border-radius: 8px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    padding: 14px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(218, 165, 32, 0.4);
+    width: 100%;
+    margin-top: 10px;
+}
+
+body[data-path="login"] .btn-primary:hover {
+    background: linear-gradient(145deg, #FFD700, #DAA520);
+    box-shadow: 0 6px 25px rgba(218, 165, 32, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Forgot Password Link */
+body[data-path="login"] .page-card-body a {
+    color: rgba(218, 165, 32, 0.8);
+    text-align: center;
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+body[data-path="login"] .page-card-body a:hover {
+    color: #DAA520;
+    text-decoration: none;
+}
+
+/* Footer */
+body[data-path="login"] .page-card::after {
+    content: "Powered by ERPNext";
+    display: block;
+    text-align: center;
+    color: rgba(218, 165, 32, 0.4);
+    font-size: 13px;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+/* Remove default Frappe branding if present */
+body[data-path="login"] .login-footer {
+    display: none;
+}
